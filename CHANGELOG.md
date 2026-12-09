@@ -1,3 +1,9 @@
+## [2.16.70](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.69...v2.16.70) (2026-12-09)
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/net to v0.64.0 ([#432](https://github.com/Belphemur/SuperSubtitles/issues/432)) ([9b75d8e](https://github.com/Belphemur/SuperSubtitles/commit/9b75d8e6e64d0a61ef57a8fd20a735c0170ecdcc))
+
 ## [2.16.69](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.68...v2.16.69) (2026-12-08)
 
 ### Bug Fixes
