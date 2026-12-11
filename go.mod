@@ -19,7 +19,7 @@ require (
 	golang.org/x/net v0.65.0
 	golang.org/x/text v0.45.0
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb
-	google.golang.org/grpc v1.85.1
+	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
 
