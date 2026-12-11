@@ -1,3 +1,9 @@
+## [2.16.72](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.71...v2.16.72) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([#436](https://github.com/Belphemur/SuperSubtitles/issues/436)) ([2b4cdb1](https://github.com/Belphemur/SuperSubtitles/commit/2b4cdb146f79faadbf267583c7d1b0756db64a6d))
+
 ## [2.16.71](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.70...v2.16.71) (2026-12-09)
 
 ### Bug Fixes
