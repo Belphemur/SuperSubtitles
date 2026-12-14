@@ -1,3 +1,9 @@
+## [2.16.73](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.72...v2.16.73) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** update module github.com/klauspost/compress to v1.21.0 ([#437](https://github.com/Belphemur/SuperSubtitles/issues/437)) ([ca30edd](https://github.com/Belphemur/SuperSubtitles/commit/ca30edd4087df48a5a064f4e0b9d91ca61426cfd))
+
 ## [2.16.72](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.71...v2.16.72) (2026-12-11)
 
 ### Bug Fixes
