@@ -1,3 +1,9 @@
+## [2.16.76](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.75...v2.16.76) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** update google.golang.org/genproto/googleapis/rpc digest to 6871568 ([#441](https://github.com/Belphemur/SuperSubtitles/issues/441)) ([c1d7df6](https://github.com/Belphemur/SuperSubtitles/commit/c1d7df6f9bdc8886672ac34dac5bd36b609fc706))
+
 ## [2.16.75](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.74...v2.16.75) (2026-12-21)
 
 ### Bug Fixes
