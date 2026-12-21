@@ -25,7 +25,7 @@ jobs:
           go env
 
       - name: Install golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: latest
       - name: Install Beads
