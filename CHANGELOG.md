@@ -1,3 +1,9 @@
+## [2.16.75](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.74...v2.16.75) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** update module github.com/failsafe-go/failsafe-go to v0.9.9 ([#440](https://github.com/Belphemur/SuperSubtitles/issues/440)) ([4f5af37](https://github.com/Belphemur/SuperSubtitles/commit/4f5af377a6937ae5136b2f791e5d718dd221e2b5))
+
 ## [2.16.74](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.73...v2.16.74) (2026-12-15)
 
 ### Bug Fixes
