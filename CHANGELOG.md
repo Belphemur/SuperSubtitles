@@ -1,3 +1,9 @@
+## [2.16.79](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.78...v2.16.79) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** update module github.com/rs/zerolog to v1.36.0 ([#445](https://github.com/Belphemur/SuperSubtitles/issues/445)) ([60e8c20](https://github.com/Belphemur/SuperSubtitles/commit/60e8c205fcbe20c3ffcd79e6c1d6273af21b5053))
+
 ## [2.16.78](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.77...v2.16.78) (2027-01-01)
 
 ### Bug Fixes
