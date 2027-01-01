@@ -1,3 +1,9 @@
+## [2.16.78](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.77...v2.16.78) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** update module github.com/nwaples/rardecode/v2 to v2.4.8 ([#444](https://github.com/Belphemur/SuperSubtitles/issues/444)) ([3146d5d](https://github.com/Belphemur/SuperSubtitles/commit/3146d5d7f55dfe66d1f303739102da602a854905))
+
 ## [2.16.77](https://github.com/Belphemur/SuperSubtitles/compare/v2.16.76...v2.16.77) (2026-12-29)
 
 ### Bug Fixes
